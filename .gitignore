@@ -211,3 +211,6 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Cardinal gold mock (812 MB; copy from NERSC, see examples/wfd_footprint/wfd_yearly_forecast.ipynb)
+examples/data/25/
